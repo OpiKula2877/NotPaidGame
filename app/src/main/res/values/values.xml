@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zvířátkov</string>
+    <color name="icon_background">#BFE8E3</color>
+    <style name="Theme.Zviratkov" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/icon_background</item>
+    </style>
+</resources>

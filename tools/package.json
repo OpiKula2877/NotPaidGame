@@ -1,0 +1,3 @@
+{ "name": "zviratkov-tools", "private": true, "type": "module",
+  "scripts": { "art": "node build-art.mjs" },
+  "dependencies": { "sharp": "^0.33.5" } }

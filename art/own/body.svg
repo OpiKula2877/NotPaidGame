@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+ <defs><radialGradient id="sh" cx=".35" cy=".2" r=".95"><stop offset="0" stop-color="#6FC3FF"/><stop offset=".6" stop-color="#3D8DF0"/><stop offset="1" stop-color="#3A5FD0"/></radialGradient>
+ <linearGradient id="ap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4E2F4"/></linearGradient>
+ <linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B6B"/><stop offset="1" stop-color="#D92B57"/></linearGradient>
+ <filter id="b"><feGaussianBlur stdDeviation="7"/></filter></defs>
+ <path d="M120 24Q60 34 46 100Q24 200 30 300H330Q336 200 314 100Q300 34 240 24Q180 10 120 24Z" fill="url(#sh)"/>
+ <path d="M66 96Q50 160 50 260" stroke="#A8E0FF" stroke-width="10" stroke-linecap="round" fill="none" opacity=".7" filter="url(#b)"/>
+ <path d="M118 30L112 110Q84 130 82 300H278Q276 130 248 110L242 30" fill="url(#ap)"/>
+ <path d="M112 110Q180 128 248 110" fill="none" stroke="#CFCBE8" stroke-width="5"/>
+ <path d="M180 214c-30-20-42-34-42-50 0-22 30-28 42-6 12-22 42-16 42 6 0 16-12 30-42 50z" fill="#FF6F87"/>
+ <path d="M104 26Q180 74 256 26Q262 50 246 62Q212 84 180 84T114 62Q98 50 104 26Z" fill="url(#sc)"/>
+ <path d="M166 74L138 128Q160 130 180 100Q200 130 222 128L194 74Z" fill="#D92B57"/><circle cx="180" cy="80" r="16" fill="#FF7E7E"/>
+</svg>
